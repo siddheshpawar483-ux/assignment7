@@ -1,0 +1,318 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body {
+height: 100%;
+width: 100%;
+padding: 10px;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+nav {
+height: 5%;
+width: 100%;
+padding: 20px;
+background-color: rgb(124, 158, 175);
+display: flex;
+justify-content: space-between;
+border-radius: 10px;
+}
+
+.myTasks h1 {
+/* display: flex;
+gap: 10px; */
+font-size: 50px;
+font-weight: 600;
+}
+
+.newTask {
+    display: flex;
+    gap: 100px;
+    cursor: pointer;
+}
+.Nbtn {
+    background-color: rgb(241, 147, 53);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.newTask div {
+display: flex;
+gap: 5px;
+cursor: pointer;
+}
+#dark{
+background-color: rgba(0, 0, 0, 0.14);
+padding: 10px 20px;
+border-radius: 10px;
+}
+h1 {
+font-weight: 400;
+}
+
+i {
+font-size: 35px;
+}
+
+#taskForm {
+height: 55%;
+width: 40%;
+position: absolute;
+left: 30%;
+top: 30%;
+display: none;
+border-radius: 20px;
+background-color: rgb(188, 214, 230);
+flex-direction: column;
+/* gap: 20px; */
+    padding: 0px 20px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 20px;
+background-color: rgba(138, 184, 206, 0.695);
+color: rgb(255, 255, 255);
+padding: 50px 20px;
+border-radius: 20px;
+}
+
+.close {
+display: flex;
+justify-content: space-between;
+cursor: pointer;
+}
+
+input {
+padding: 10px 20px;
+font-size: 20px;
+border-radius: 10px;
+border: 1px solid gray;
+outline: none;
+}
+
+.cat-opt {
+display: flex;
+gap: 20px;
+}
+
+label {
+padding: 10px 15px;
+font-size: 20px;
+border-radius: 10px;
+border: 1px solid gray;
+outline: none;
+color: black;
+}
+
+select {
+padding: 10px 15px;
+border-radius: 10px;
+border: 0.1px solid gray;
+}
+
+#add {
+padding: 15px 0px;
+font-size: 20px;
+font-weight: 600;
+border-radius: 10px;
+border: 1px solid gray;
+outline: none;
+
+}
+
+#tasks {
+min-height: 150px;
+width: 100%;
+margin-top: 20px;
+padding: 10px 20px;
+clear: both;
+}
+
+.heading {
+    background-color: rgb(75, 163, 213);
+    padding: 20px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+p {
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+#btns {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    padding: 5px 20px;
+    font-weight: 400;
+font-size: 20px;
+    font-weight: 300;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+.update {
+    background-color: rgb(151, 179, 204);
+}
+
+.comp {
+    background-color: rgb(67, 218, 117);
+}
+
+.del {
+    background-color: rgb(215, 34, 34);
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.white {
+    background-color: white;
+    color: black;
+}
+
+
+/* DARK MODE FORM FIX */
+body.dark #taskForm {
+    background-color: #f5ecec;
+    color: white;
+}
+
+body.dark #taskForm .close{
+    color: black;
+}
+
+/* button */
+body.dark #taskForm button {
+    background-color: #555;
+    color: white;
+}
+
+#tasks + .event-section,
+.event-section + .pipeline-section {
+    margin-top: 24px;
+}
+
+/* New sections styles */
+.event-section, .pipeline-section {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.event-section h2, .pipeline-section h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.panel {
+    background: #f0f4f6;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #d6dfe6;
+    color: #222;
+}
+
+.panel h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+
+.panel.parent {
+    margin-top: 12px;
+    padding: 24px;
+}
+
+.child-container {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.child-btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    color: #222;
+}
+
+.hint {
+    color: #666;
+}
+
+.pipeline-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #e3e6ea;
+    color: #222;
+    font-weight: 500;
+}
+
+/* Dark mode for new sections */
+body.dark .event-section,
+body.dark .pipeline-section {
+    color: white;
+}
+
+body.dark .event-section h2,
+body.dark .pipeline-section h2 {
+    color: white;
+}
+
+body.dark .panel {
+    background: #2a2a2a;
+    border-color: #444;
+    color: white;
+}
+
+body.dark .panel h4 {
+    color: white;
+}
+
+body.dark .card {
+    background: #333;
+    border-color: #555;
+    color: white;
+}
+
+body.dark .child-btn {
+    background: #444;
+    border-color: #666;
+    color: white;
+}
+
+body.dark .hint {
+    color: #aaa;
+}
+

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+<title>Task Manager</title>
+</head>
+
+<body>
+
+<main>
+<nav>
+<div class="myTasks">
+
+<h1>Task Manager</h1>
+</div>
+
+<div class="newTask">
+               
+                <div class="Nbtn">
+                    <i class="ri-add-fill"></i>
+                    <h1 id="new-task">New Task</h1>
+                </div>
+                <div>
+                    <i id="dark" class="ri-sun-line"></i>
+                </div>
+</div>
+</nav>
+</main>
+
+<div id="taskForm">
+<div class="close"> 
+<div></div>
+<h1 id="close">X</h1>
+</div>
+
+<form >
+        
+        <input id="taskInput" type="text" placeholder="Task Title">
+        <input id="taskDiscription" type="text" placeholder="Description">
+<div class="cat-opt">
+<!-- <label for="category">Select Category:</label> -->
+
+<select name="category" id="category">
+<option value="" disabled selected>Select a category</option>
+<option value="Development">Development</option>
+<option value="Design">Design</option>
+<option value="Marketing">Marketing</option>
+<option value="Planning">Planning</option>
+<option value="Bug Fixes">Bug Fixes</option>
+<option value="Learning">Learning</option>
+</select>
+</div>
+<button id="add">Add Task</button>
+</form>
+</div>
+
+<div id="tasks">
+        <ul>
+        <!-- <ul>
+           <li>First Task</li>
+            <li>Second Task</li>
+        </ul>
+            <p>Category</p>
+        </ul> -->
+</div>
+
+<script src="script.js"></script>
+ 
+<!-- New informational sections -->
+<section class="event-section">
+    <h2>Event Bubbling / Capturing</h2>
+    <div class="panel grandparent">
+        <h4>Grandparent</h4>
+        <div class="panel parent">
+            <h4>Parent</h4>
+            <div class="child-container">
+                <button class="child-btn">Child (Event)</button>
+                <span class="hint">(Use Browser Console)</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pipeline-section">
+    <h2>Browser Rendering Pipeline</h2>
+    <div class="pipeline-cards">
+        <div class="card">HTML → Parsing → Tokenization → DOM Tree</div>
+        <div class="card">CSS → CSSOM Tree</div>
+        <div class="card">DOM + CSSOM → Render Tree</div>
+    </div>
+</section>
+</body>
+
+</html>
+</html>
+
